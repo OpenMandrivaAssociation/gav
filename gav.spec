@@ -14,6 +14,7 @@ Source12:	%{name}32.png
 Source13:	%{name}48.png
 Patch0:		gav-0.9.0-mdv-fix-gcc-4.3.patch
 Patch1:		gav-0.9.0-no-strip.patch
+BuildRequires:	make
 BuildRequires:	pkgconfig(sdl)
 BuildRequires:	pkgconfig(SDL_image)
 BuildRequires:	pkgconfig(SDL_net)
