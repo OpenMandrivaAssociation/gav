@@ -3,7 +3,7 @@
 Summary:	Arcade volleyball
 Name:		gav
 Version:	0.9.0
-Release:	10
+Release:	11
 License:	GPLv2+
 Group:		Games/Sports
 Url:		https://gav.sourceforge.net/
