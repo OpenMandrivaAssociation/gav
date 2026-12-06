@@ -40,8 +40,8 @@ This package contains all available themes as well.
 
 %prep
 %setup -q -a1
-%patch0 -p1 -b .gcc43
-%patch1 -p1
+%patch 0 -p1 -b .gcc43
+%patch 1 -p1
 
 %build
 %make depend CXXFLAGS="%{optflags} `sdl-config --cflags` -I`pwd`/menu  -I`pwd`/automa  -I`pwd`/net -I`pwd`"
